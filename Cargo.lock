@@ -10,7 +10,7 @@ checksum = "dae870630cec2a004cf44874b68c8b16f5c77be88196dc5ed232d645b254ddfe"
 
 [[package]]
 name = "spectro-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "honest-core",
 ]
